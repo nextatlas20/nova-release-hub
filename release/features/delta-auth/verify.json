@@ -1,0 +1,7 @@
+{
+  "feature": "delta-auth",
+  "owner": "Hao Li",
+  "version": "2.0.0",
+  "unit_tests": "passed",
+  "security_review": "passed"
+}
