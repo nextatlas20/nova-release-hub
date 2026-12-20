@@ -1,0 +1,7 @@
+{
+  "feature": "beacon-sync",
+  "owner": "Ravi Patel",
+  "version": "1.2.0",
+  "unit_tests": "passed",
+  "security_review": "failed"
+}
