@@ -1,0 +1,7 @@
+{
+  "feature": "frost-index",
+  "owner": "Tomas Berg",
+  "version": "0.3.7",
+  "unit_tests": "passed",
+  "security_review": "passed"
+}
