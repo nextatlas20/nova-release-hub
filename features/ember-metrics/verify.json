@@ -1,0 +1,7 @@
+{
+  "feature": "ember-metrics",
+  "owner": "Priya Raman",
+  "version": "1.4.3",
+  "unit_tests": "passed",
+  "security_review": "passed"
+}
